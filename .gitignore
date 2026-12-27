@@ -1,0 +1,8 @@
+node_modules/
+dist/
+private/
+*.log
+.env*
+*.zip
+*.webm
+*.docx

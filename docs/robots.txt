@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onkaraher3105.github.io/interactup-universe/sitemap.xml
